@@ -12,7 +12,7 @@ import uvicorn
 # ─────────────────────────────────────────
 #  Konfigurasi
 # ─────────────────────────────────────────
-MODEL_PATH = "best_model_final.keras"   # Letakkan file model di folder yang sama
+MODEL_PATH = "model_anemia_kfold_final.keras"   # Letakkan file model di folder yang sama
 IMG_SIZE   = (224, 224)
 THRESHOLD  = 0.4968   # Ganti dengan Youden's J threshold optimal dari notebook jika ada
 
